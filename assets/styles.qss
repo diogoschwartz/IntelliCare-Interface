@@ -1,0 +1,69 @@
+
+/* Main Window Background */
+QMainWindow {
+    background-color: #f0f4f8;
+}
+
+/* Questionnaire Widget (Left Panel) */
+QWidget#QuestionnaireWidget {
+    background-color: #ffffff;
+    border-right: 1px solid #d1d9e6;
+}
+
+/* Graph Widget (Right Panel) */
+QWidget#GraphWidget {
+    background-color: #ffffff;
+}
+
+/* Titles and Questions */
+QLabel#QuestionLabel {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2c3e50;
+    padding: 20px;
+    qproperty-alignment: AlignCenter;
+}
+
+QLabel#WelcomeLabel {
+    font-size: 28px;
+    font-weight: bold;
+    color: #34495e;
+    margin-bottom: 20px;
+}
+
+/* Answer Buttons */
+QPushButton {
+    background-color: #ffffff;
+    border: 2px solid #3498db;
+    border-radius: 12px;
+    color: #3498db;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 10px 40px; /* Top/Bottom 10px, Left/Right 40px */
+}
+
+QPushButton:hover {
+    background-color: #3498db;
+    color: #ffffff;
+}
+
+QPushButton:pressed {
+    background-color: #2980b9;
+    border-color: #2980b9;
+}
+
+/* Result Labels */
+QLabel#ResultLabel {
+    font-size: 32px;
+    font-weight: bold;
+    padding: 20px;
+}
+
+/* Priority Colors for Results (Assuming dynamic styling or classes will be applied, 
+   but here are some base classes if we used setProperty) */
+
+QLabel[priority="red"] { color: #e74c3c; }
+QLabel[priority="orange"] { color: #e67e22; }
+QLabel[priority="yellow"] { color: #f1c40f; }
+QLabel[priority="green"] { color: #27ae60; }
